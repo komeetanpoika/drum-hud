@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.lock
+settings.json
+models/drumsep.ckpt
+models/drumsep.yaml
+models/judge.pkl
