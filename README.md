@@ -60,7 +60,11 @@ Measured on the 23 songs of [MDB Drums](https://github.com/CarlSouthall/MDBDrums
 
 Overall counts hi-hat and ride as one, as the game does. It is tuned to show few wrong notes rather than to catch every soft one.
 
-## Credits and licences
+## Licence
+
+The code is under the [MIT licence](LICENSE). The trained classifier, `models/judge.pkl.gz`, is not: it is for non-commercial use only, because of the data it was trained on (see below).
+
+## Credits and third-party licences
 
 - `mdx23c.py` is from [Music-Source-Separation-Training](https://github.com/ZFTurbo/Music-Source-Separation-Training) by Roman Solovyev, MIT licence (text in the file).
 - The DrumSep model is by aufr33 and jarredou. It is downloaded by the installer and not included here; one listing gives its licence as CC BY-NC-SA 4.0.
